@@ -1,0 +1,214 @@
+Project Name
+
+Advanced ATM Banking Management System
+
+File Name
+advanced_atm_system.py
+Technologies Used
+Python 3
+OOP (Object-Oriented Programming)
+File Handling (JSON/CSV)
+Datetime Module
+Random Module
+OS Module
+SQLite (Optional)
+Tkinter (Optional GUI)
+Functions Included
+Authentication
+Login using ATM PIN
+3 Login Attempts
+Account Lock after 3 wrong attempts
+Forgot PIN
+Change PIN
+Logout
+Account Management
+Check Balance
+Deposit Money
+Withdraw Money
+Fast Cash
+Transfer Money
+Cash Deposit
+Cash Withdrawal
+Account Details
+Update Mobile Number
+Update Email
+Update Address
+Transaction Features
+Mini Statement
+Transaction History
+Last 10 Transactions
+Download Receipt
+Print Receipt
+Search Transaction
+Daily Transaction Limit
+Banking Features
+Open New Account
+Close Account
+Generate Account Number
+Interest Calculator
+Fixed Deposit
+Loan EMI Calculator
+Recharge Mobile
+Pay Electricity Bill
+Pay Water Bill
+Pay Gas Bill
+UPI Payment
+QR Payment
+Security Features
+PIN Encryption
+OTP Verification
+Account Lock
+Login History
+Password Strength Checker
+Session Timeout
+Admin Features
+View All Accounts
+Delete Account
+Search Customer
+View Total Balance
+Total Customers
+View Daily Transactions
+Backup Database
+Restore Database
+Reports
+Monthly Statement
+Transaction Report
+Deposit Report
+Withdrawal Report
+PDF Receipt
+CSV Export
+Utilities
+Date & Time
+Currency Converter
+EMI Calculator
+Interest Calculator
+Loan Eligibility Checker
+Suggested Functions
+login()
+
+logout()
+
+create_account()
+
+delete_account()
+
+change_pin()
+
+forgot_pin()
+
+verify_otp()
+
+check_balance()
+
+deposit_money()
+
+withdraw_money()
+
+fast_cash()
+
+transfer_money()
+
+mini_statement()
+
+transaction_history()
+
+print_receipt()
+
+search_transaction()
+
+pay_electricity_bill()
+
+pay_water_bill()
+
+pay_gas_bill()
+
+mobile_recharge()
+
+upi_payment()
+
+qr_payment()
+
+fixed_deposit()
+
+calculate_interest()
+
+loan_emi()
+
+account_details()
+
+update_profile()
+
+change_mobile()
+
+change_email()
+
+change_address()
+
+generate_account_number()
+
+backup_data()
+
+restore_data()
+
+admin_login()
+
+admin_dashboard()
+
+view_all_users()
+
+delete_user()
+
+exit_system()
+Suggested Project Structure
+Advanced_ATM_System/
+│
+├── advanced_atm_system.py
+├── users.json
+├── transactions.json
+├── admin.json
+├── receipts/
+├── database.db
+├── utils.py
+├── account.py
+├── transaction.py
+├── admin.py
+├── authentication.py
+├── reports.py
+├── requirements.txt
+└── README.md
+Python Concepts Used
+Variables
+Functions
+Loops
+Conditional Statements
+Exception Handling
+Classes & Objects
+Inheritance
+File Handling
+JSON
+SQLite
+Modules
+Packages
+Date & Time
+Random Numbers
+Regular Expressions
+OOP Principles
+Extra Advanced Features
+Face Recognition Login (using OpenCV)
+Fingerprint Authentication (simulation)
+QR Code Payments
+AI Chatbot Banking Assistant
+Voice Assistant
+Email Notifications
+SMS Alerts
+PDF Statement Generation
+Graphical Dashboard
+Dark Mode GUI
+Multi-language Support
+Online Banking Simulation
+Cloud Backup
+Data Encryption
+Fraud Detection (basic rules)
+Analytics Dashboard with Charts
+Final File Name
+advanced_atm_system.py
